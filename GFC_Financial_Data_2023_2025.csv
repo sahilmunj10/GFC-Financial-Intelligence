@@ -1,0 +1,10 @@
+Company,Fiscal Year,Total Revenue (USD millions),Net Income (USD millions),Total Assets (USD millions),Total Liabilities (USD millions),Cash Flow from Operating Activities (USD millions),Fiscal Year End,10-K Source URL
+Microsoft,2023,211915,72361,411976,205753,87582,2023-06-30,https://www.microsoft.com/investor/reports/ar23/
+Microsoft,2024,245122,88136,512163,243686,118548,2024-06-30,https://www.microsoft.com/investor/reports/ar24/
+Microsoft,2025,281724,101832,619003,275524,136162,2025-06-30,https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm
+Tesla,2023,96773,14974,106618,43009,13256,2023-12-31,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
+Tesla,2024,97690,7153,122070,48390,14923,2024-12-31,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
+Tesla,2025,94827,3855,137806,54941,14747,2025-12-31,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
+Apple,2023,383285,96995,352583,290437,110543,2023-09-30,https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm
+Apple,2024,391035,93736,364980,308030,118254,2024-09-28,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
+Apple,2025,416161,112010,359241,285508,111482,2025-09-27,https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm
